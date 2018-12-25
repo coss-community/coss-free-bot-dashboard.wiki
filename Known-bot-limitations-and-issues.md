@@ -1,0 +1,18 @@
+## Terms
+
+Base currency - if pair is COSS_ETH, then ETH is a base currency
+Secondary currency - if pair is COSS_ETH, then COSS is a base currency
+
+## Limitations
+
+* You can only accumulate secondary currency.
+
+* Orders are separated even if they have the same price. So it is possible to have 1000 orders with price 0.000123 ETH
+
+* Fees calculation is not accurate if your order was executed in multiple trades and some of the trades were using CFT and some of them - not. Though its a very-very rare case.
+
+* Bot statistics can't be shared across multiple bots
+
+* Bot statistics assume you don't change pair where bot works. For example, if you started with COSS_ETH, accumulated some statistics and then changed pair variable to BTC_USDT - dashboard will keep showing COSS_ETH values but using BTC_USDT currencies. If you need another pair - create a new bot. Don't forget to remove or turn off unnecessary bots.
+
+* You can backup/dump all the data bot has, but there is no built-in tools - you have to do it using some programming/heroku tools. Its not covered by bot.
