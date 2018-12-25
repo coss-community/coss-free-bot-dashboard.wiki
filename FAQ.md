@@ -2,7 +2,7 @@
 
 ### Is it safe to provide my Private Key to this bot?
 
-This is an open source software. You should use it on your own risk. Anyone can inspect source code. After code is deployed to Heroku its under your total control - it can't be changed by bot author. Bot does not send any information anywhere. Your private keys are protected by Heroku account. You can turn on 2FA for Heroku amount as well.
+This is an open source software. You should use it on your own risk. Anyone can inspect source code. After code is deployed to Heroku its under your total control - it can't be changed by bot author. Bot does not send any information anywhere. Your private keys are protected by Heroku account. You can turn on 2FA for Heroku account as well.
 
 ### Is this bot free?
 
