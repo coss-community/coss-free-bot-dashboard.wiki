@@ -15,7 +15,7 @@ Remember that lot_size is dependent on COSS  rules. For example, currently, mini
 
 ### How do I see that bot is running?
 Of course, you can check it by seeing whether orders are placed on the exchange. Its 100%-proof option.
-There is a green/red dot on the dashboard and last update time. If dot is green - all ok. If its red - you can see an error message by hovering this dot.
+There is a green/red dot on the dashboard and last update time. If dot is green - all ok. If its red - error message will be displayed.
 
 ### What is the picture and a name on the dashboard?
 This is just a gamification element. Assuming your settings - your bot will be assigned random name and image. For example, interval = 600; profit = 10%; lot_size = 100 gives you bot who's name is Alice and interval = 3600; profit = 2%; lot_size = 200 gives you bot with name Bob. In a month you can see that Alice earned 1 ETH profit and Bob earned 10 ETH profit.
