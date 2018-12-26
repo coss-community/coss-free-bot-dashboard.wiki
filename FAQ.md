@@ -24,8 +24,5 @@ Data is provided by https://randomuser.me/
 You can turn it off by setting variable BOT_PERSONALIZATION to anything except of "yes"
 No data is provided to https://randomuser.me/ except of a hash string of your interval/profit/lot_size parameters
 
-### How often dashboard is updated?
-To be able to run bot on a free heroic plan, some limitations are applied. Thats why dashboard update is triggered each time trade cycle is processed. It depends on interval variable. Also, bot only counts completed trades. Completed trade - is when BUY order and SELL order are both filled. For example, trade cycle is started, you place BUY order for 10 coss with price 0.0006 ETH and instantly set SELL order for 10 coss with price 0.0007 ETH. Trade will be completed only when this SELL order will be filled.
-
 ### Why dashboard takes a long time to load sometimes?
 Because web dashboard goes asleep after 30 minutes of inactivity on free Heroke plans.
