@@ -20,3 +20,5 @@ Secondary currency - if pair is COSS_ETH, then COSS is a base currency
 * **IMPORTANT** When you change bot variables - bot restarts each time. And when bot starts - it makes initial bid. Be careful with that cause a lot of bot restarts will trigger a lot of bids and your balance may disappear.
 
 * All bot interactions (start/stop/change variable/view logs etc) are done using Heroku interface. Its pretty simple, but its another topic. Please, explore it if you want for example, to change bot variables (its under Settings - Reveal Variable section)
+
+* **IMPORTANT** Keep in mind, it is advised to keep your secondary currency balance equal to your LOT_SIZE. This is because bot it currently implemented in a very straightforward way. And thats why it may happen that BUY order is FILLED only partially. Or COSS API works too slow. And because of this if secondary currency balance is 0 (for example) SELL order will get an error "Not enough balance"
