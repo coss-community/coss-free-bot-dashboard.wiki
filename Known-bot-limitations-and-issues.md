@@ -9,8 +9,6 @@ Secondary currency - if pair is COSS_ETH, then COSS is a base currency
 
 * **IMPORTANT** When you change bot variables - bot restarts each time. And when bot starts - it makes initial bid. Be careful with that cause a lot of bot restarts will trigger a lot of bids and your balance may disappear.
 
-* You can only accumulate secondary currency.
-
 * Orders are separated even if they have the same price. So it is possible to have 1000 orders with price 0.000123 ETH
 
 * Fees calculation is not accurate if your order was executed in multiple trades and some of the trades were using CFT and some of them - not. Though its a very-very rare case.
