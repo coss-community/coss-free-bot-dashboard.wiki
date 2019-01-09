@@ -26,3 +26,8 @@ No data is provided to https://randomuser.me/ except of a hash string of your in
 
 ### Why dashboard takes a long time to load sometimes?
 Because web dashboard goes asleep after 30 minutes of inactivity on free Heroke plans.
+
+### What is BOT_STRATEGY parameter doing?
+In case of trading on COSS_ETH pair what happens on each trading cycle:
+- BULL: place BUY limit order with the first ASK price for LOT_SIZE amount of COSS and then place SELL limit order with the price equal to price that BUY order was placed + PROFIT percentage
+- BEAR strategy means: place SELL limit order with the first BID price for LOT_SIZE amount of COSS then place BUY limit order with the price equal to that SELL order was placed - PROFIT percentage
